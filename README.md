@@ -62,11 +62,11 @@ Sou Junior Alves, Javascript/Typescript Developer 🚀, apaixonado por tecnologi
 **▶️ Vídeos recentes em meu canal:**
 
 <!-- YOUTUBE:START -->
+- [Por que aumentar o connection pool pode piorar tudo](https://www.youtube.com/watch?v=QxENLc4l7VY)
 - [Race condition: e se duas requests chegarem juntas?](https://www.youtube.com/watch?v=zHqUTlCaGIQ)
 - [Como a internet funciona: DNS, TCP, TLS e HTTP](https://www.youtube.com/watch?v=lLK0CKlAA1Y)
 - [ACID na prática: o que seu banco garante sozinho?](https://www.youtube.com/watch?v=poYXbIJ3qJc)
 - [Encurtador de URLs: system design do zero](https://www.youtube.com/watch?v=9Hpde0BDRDU)
-- [Teorema CAP em entrevista: resposta fraca vs forte](https://www.youtube.com/watch?v=PlVNatrN9-M)
 <!-- YOUTUBE:END -->
 
 **📕 Posts recentes em meu blog:**
